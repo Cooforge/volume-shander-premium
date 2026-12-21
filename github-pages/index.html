@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Volume Shader BM — GPU Benchmark</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gl-canvas" aria-label="Volume Shader BM 3D Mandelbulb GPU Benchmark"></canvas>
+
+  <div class="hud hud-top-left" aria-live="polite">
+    <div class="hud-title">Volume Shader BM</div>
+    <div class="hud-metrics">
+      <span id="fps-value">0.0 FPS</span>
+      <span class="sep">·</span>
+      <span id="ms-value">0.0 ms</span>
+      <span class="sep">·</span>
+      <span id="res-value">0×0</span>
+    </div>
+  </div>
+
+  <div class="hud hud-top-right">
+    <div class="preset-group" role="group" aria-label="Mức tải GPU">
+      <button type="button" data-preset="light">Nhẹ</button>
+      <button type="button" data-preset="heavy">Nặng</button>
+      <button type="button" data-preset="ultra">Cực nặng</button>
+      <button type="button" data-preset="extreme" class="active">Siêu nặng</button>
+    </div>
+  </div>
+
+  <div class="hud hud-bottom-left">
+    <span>Kéo chuột hoặc chạm tay xoay 360° · Cuộn / chụm để phóng to</span>
+  </div>
+
+  <div class="hud hud-bottom-right">
+    <button type="button" id="btn-autorotate" aria-pressed="true">Tự xoay trái: Bật</button>
+    <button type="button" id="btn-reset">Đặt lại góc</button>
+    <button type="button" id="btn-fullscreen">Toàn màn hình</button>
+  </div>
+
+  <div id="webgl-error" class="error-overlay" hidden>
+    <h1>Không thể khởi tạo WebGL2</h1>
+    <p>Trình duyệt hoặc thiết bị này chưa hỗ trợ tăng tốc GPU WebGL2.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
